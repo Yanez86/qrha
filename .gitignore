@@ -1,0 +1,4 @@
+# dati e prove: mai nel repository (archivio.json lo scrive solo l'app, attraverso GitHub)
+db.json
+dati/
+sviluppo/*.json
